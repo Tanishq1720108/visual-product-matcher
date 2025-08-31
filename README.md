@@ -269,3 +269,5 @@ For technical support or questions:
 ---
 
 **🎉 Your Visual Product Matcher is ready to use! Upload an image and discover similar products with advanced hybrid ML technology.**
+#   v i s u a l - p r o d u c t - m a t c h e r  
+ 
